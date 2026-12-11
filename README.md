@@ -1,0 +1,2 @@
+# thelook_ecommerce_analysis
+Analisis Data thelook_ecommerce
